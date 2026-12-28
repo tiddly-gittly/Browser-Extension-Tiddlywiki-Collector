@@ -49,9 +49,9 @@
   "DefaultTagsForAssetsDescription": "图片等资源也可以被剪藏下来，并在 Markdown 或 WikiText 中被引用。这些资源带有的标签在这里设置，可以和网页主要内容带不一样的标签，作出区分。",
   "SelectTagsForAssets": "选择资源的标签…",
   "Error": {
-    "WebServer403": "Error403: You need to enable server AllowAllExternalFilters",
-    "WebServerCORS": "ErrorCORS: Your browsr turn request to HTTPS cuase it failed",
-    "WebServerUnknown": "Error: Unknown request error",
+    "WebServer403": "错误 403：请检查太微服务器是否允许执行外部筛选器（AllowAllExternalFilters）。",
+    "WebServerCORS": "CORS 错误：浏览器阻止了请求。请检查浏览器是否将 HTTP 请求改为了 HTTPS。",
+    "WebServerUnknown": "加载标签时发生未知错误。",
     "GetUserName": "错误：获取用户名"
   },
   "ClearAllServersConfirmQuestion": "你确定要清除所有服务器吗？"
